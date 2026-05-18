@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cattax — AI infrastructure for Kentucky local business filings</title>
+    <meta
+      name="description"
+      content="Cattax helps CPAs and tax preparers automate Kentucky local business tax filings from completed federal returns, with local AI inference and preparer review."
+    />
+    <meta name="theme-color" content="#2e5d43" />
+    <meta property="og:title" content="Cattax — AI infrastructure for Kentucky local business filings" />
+    <meta
+      property="og:description"
+      content="Upload a return once. Review with preparer oversight. Populate city and county returns across Kentucky."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-nav" data-nav>
+      <a class="brand" href="#top" aria-label="Cattax home">
+        <span class="brand__mark" aria-hidden="true">C</span>
+        <span class="brand__name">Cattax</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+        Menu
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation" data-nav-links>
+        <a href="#problem">Problem</a>
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#trust">Data residency</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#waitlist">Get on the waitlist</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow-pill"><span></span>For Kentucky multi-county firms</p>
+          <h1 id="hero-title">
+            Upload once.<br />
+            <span>Populate</span> every KY local form.
+          </h1>
+          <p class="hero__lede">
+            Cattax helps CPAs, preparers, and tax professionals automate Kentucky local business tax filings using data
+            directly from completed federal returns.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#waitlist">Get on the waitlist <span aria-hidden="true">→</span></a>
+            <a class="button button--ghost" href="#how">How it works <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero__support">One return. Dozens of filings. Built for modern tax firms.</p>
+        </div>
+
+        <div class="form-stage" aria-label="Interactive sample local tax forms">
+          <button class="form-peek form-peek--left" type="button" data-peek="prev" aria-label="Show previous sample form"></button>
+          <button class="form-peek form-peek--right" type="button" data-peek="next" aria-label="Show next sample form"></button>
+          <div class="form-featured" data-featured-form></div>
+          <div class="form-stage__hint" data-stage-hint>Sample forms auto-cycle. Click a pending value to approve it.</div>
+        </div>
+      </section>
+
+      <section class="problem band" id="problem" aria-labelledby="problem-title">
+        <div class="section-shell split split--wide">
+          <div>
+            <p class="section-kicker">The problem</p>
+            <h2 id="problem-title">A federal return finishes. Then the re-keying starts.</h2>
+          </div>
+          <div>
+            <p class="body-large">
+              A preparer wraps up an 1120-S, 1120, or 1065, then has to take the same line items — adjusted for
+              apportionment, deductions, and local quirks — into anywhere from 1 to 15+ different Kentucky city and county
+              forms. Each jurisdiction has its own form, rate, line numbering, deduction rules, and remit-to address. The
+              work is tedious, error-prone, and burns hours that should go into higher-value advisory work.
+            </p>
+            <div class="stat-grid" aria-label="Kentucky local filing pain points">
+              <div class="stat-card"><strong>1–15+</strong><span>KY local filings per client</span></div>
+              <div class="stat-card"><strong>~400</strong><span>distinct local jurisdictions in KY</span></div>
+              <div class="stat-card"><strong>hours</strong><span>lost re-keying line items</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="how section-shell" id="how" aria-labelledby="how-title">
+        <div class="section-heading section-heading--center">
+          <p class="section-kicker">How it works</p>
+          <h2 id="how-title">Three steps. <span>Preparer in the loop</span> at every one.</h2>
+        </div>
+        <div class="step-grid">
+          <article class="lift-card">
+            <div class="step-head"><strong>01</strong><span></span></div>
+            <h3>Import the return</h3>
+            <p>Bring in the completed federal return — 1120-S, 1120, 1065, K-1s. It becomes the single source of truth.</p>
+          </article>
+          <article class="lift-card">
+            <div class="step-head"><strong>02</strong><span></span></div>
+            <h3>AI extracts &amp; populates</h3>
+            <p>Line items are extracted with confidence scoring, then jurisdiction logic fills every local form.</p>
+          </article>
+          <article class="lift-card">
+            <div class="step-head"><strong>03</strong><span></span></div>
+            <h3>Preparer reviews &amp; approves</h3>
+            <p>A field-by-field review queue surfaces what needs human judgment before filing-ready output is prepared.</p>
+          </article>
+        </div>
+        <div class="browser-shell" aria-label="Illustrative Cattax review summary mockup">
+          <div class="browser-shell__chrome">
+            <span></span><span></span><span></span>
+            <div><b>●</b> cattax.ai/clients/acme-logistics/review</div>
+          </div>
+          <div class="county-dashboard">
+            <div class="county-dashboard__top">
+              <strong>Acme Logistics LLC</strong>
+              <span>EIN 47-•••3210</span>
+              <small><i class="ok"></i>4 approved</small>
+              <small><i class="warn"></i>2 review</small>
+              <small><i></i>4 populated</small>
+              <small><i class="bad"></i>1 flag</small>
+            </div>
+            <div class="progress-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="county-grid" data-county-grid></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pillars section-shell" aria-label="Cattax product pillars">
+        <article class="pillar-card">
+          <div>
+            <p class="section-kicker">Pillar I</p>
+            <h3>One return in, dozens of filings out.</h3>
+            <p>Federal data flows into every Kentucky local form the client owes — across cities and counties.</p>
+          </div>
+          <div class="fanout-art" aria-hidden="true">
+            <div class="source-doc">Federal return<br /><strong>1120-S</strong></div>
+            <ul>
+              <li>Louisville</li><li>Lexington</li><li>Bowling Green</li><li>Boone Co.</li><li>Kenton Co.</li><li>+ 6 more</li>
+            </ul>
+          </div>
+        </article>
+        <article class="pillar-card pillar-card--reverse">
+          <div>
+            <p class="section-kicker">Pillar II</p>
+            <h3>AI-assisted, preparer-approved.</h3>
+            <p>AI handles extraction and population. The preparer reviews and approves. Oversight stays central.</p>
+          </div>
+          <div class="review-queue" aria-label="Illustrative review queue">
+            <div class="review-queue__bar"><span></span><strong>Review queue · TY 2025</strong><small>14 of 187 to review</small></div>
+            <div data-review-queue></div>
+          </div>
+        </article>
+        <article class="pillar-card">
+          <div>
+            <p class="section-kicker">Pillar III</p>
+            <h3>Built specifically for Kentucky multi-county firms.</h3>
+            <p>The apportionment engine, form library, and jurisdiction logic are purpose-built for KY locals.</p>
+          </div>
+          <div class="ky-map" aria-label="Abstract map of Kentucky jurisdictions" data-ky-map></div>
+        </article>
+      </section>
+
+      <section class="features section-shell" id="features" aria-labelledby="features-title">
+        <div class="section-heading section-heading--center">
+          <p class="section-kicker">What's inside</p>
+          <h2 id="features-title">Core capabilities</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="lift-card"><span>01</span><h3>Import Business Tax Return Data</h3><p>Bring in completed federal returns as the source of truth.</p></article>
+          <article class="lift-card"><span>02</span><h3>AI-Assisted Form Extraction</h3><p>Line items extracted with confidence scoring, not blind copy-paste.</p></article>
+          <article class="lift-card"><span>03</span><h3>Auto-Populate Local KY Forms</h3><p>Every city and county form filled from the same source data.</p></article>
+          <article class="lift-card"><span>04</span><h3>Multi-County Filing Support</h3><p>Built from the ground up for clients filing across many jurisdictions.</p></article>
+          <article class="lift-card"><span>05</span><h3>Preparer Review &amp; Approval</h3><p>A field-by-field queue surfacing what needs human judgment.</p></article>
+          <article class="lift-card"><span>06</span><h3>Reduce Manual Data Entry</h3><p>Eliminate the re-keying that eats billable hours.</p></article>
+          <article class="lift-card"><span>07</span><h3>Hours Back on Every Return</h3><p>Measurable time savings on every multi-county engagement.</p></article>
+        </div>
+      </section>
+
+      <section class="trust" id="trust" aria-labelledby="trust-title">
+        <div class="section-shell split split--wide">
+          <div>
+            <p class="trust-pill">Data residency</p>
+            <h2 id="trust-title">Your client data never leaves <span>hardware we operate</span>.</h2>
+            <p>
+              Cattax runs AI inference locally, on hardware operated by Cattax. No third-party AI APIs. No cloud round-trips
+              with client tax data. No sending 1120s and K-1s to OpenAI, Anthropic, or Google to be processed.
+            </p>
+            <p class="trust__muted">
+              For a profession where client confidentiality is a regulated obligation, this is meaningfully different from
+              the rest of the AI-in-tax category.
+            </p>
+            <ul class="trust-points">
+              <li><strong>Local AI inference</strong><span>No third-party model APIs. No data leaves our hardware.</span></li>
+              <li><strong>Strict tenant isolation</strong><span>Database, application, and filesystem isolation at every layer.</span></li>
+              <li><strong>Encrypted at rest &amp; in transit</strong><span>AES-256 storage. TLS in transit.</span></li>
+              <li><strong>Append-only audit trail</strong><span>Every state change recorded. Reconstructable on demand.</span></li>
+            </ul>
+          </div>
+          <div class="hardware-diagram" aria-label="Cattax-operated hardware diagram">
+            <div class="hardware-diagram__box hardware-diagram__box--active">
+              <em>operated by cattax</em>
+              <span>Return upload <small>TLS</small></span>
+              <span>Extraction model <small>local · GPU</small></span>
+              <span>Apportionment <small>KY rules</small></span>
+              <span>Review queue <small>preparer</small></span>
+              <span>Populated forms <small>AES-256</small></span>
+              <b>cattax hw</b>
+            </div>
+            <div class="hardware-diagram__box hardware-diagram__box--muted">
+              <em>not used</em>
+              <span>OpenAI API <small>×</small></span>
+              <span>Anthropic API <small>×</small></span>
+              <span>Google Vertex <small>×</small></span>
+              <span>AWS Bedrock <small>×</small></span>
+              <p>No client tax data is sent to third-party model APIs.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="audience section-shell" aria-labelledby="audience-title">
+        <div class="split">
+          <div>
+            <p class="section-kicker">Who it's for</p>
+            <h2 id="audience-title">CPAs and preparers running Kentucky books across many jurisdictions.</h2>
+            <p class="body-large">Cattax is at its best for firms with a meaningful book of business spread across multiple Kentucky cities and counties.</p>
+            <div class="tag-list">
+              <span>CPA firms</span><span>Tax preparers</span><span>Multi-county practices</span><span>Small &amp; mid-size firms</span><span>Boutique advisory</span>
+            </div>
+          </div>
+          <div>
+            <p class="logo-wall-label">Design partners</p>
+            <div class="logo-wall" aria-label="Placeholder design partner logo wall">
+              <span>Bluegrass CPAs</span><span>Knob Hill Tax</span><span>Cumberland Adv.</span><span>Riverbend LLP</span><span>Pinecrest Group</span><span>Falls Tax Co.</span><span>Walnut Hill</span><span>Old Forge CPA</span><span>Mt. Sterling Tax</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq section-shell" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading section-heading--center">
+          <p class="section-kicker">FAQ</p>
+          <h2 id="faq-title">Things firms ask before they sign up.</h2>
+        </div>
+        <div class="faq-list" data-faq-list></div>
+      </section>
+
+      <section class="waitlist section-shell" id="waitlist" aria-labelledby="waitlist-title">
+        <div class="waitlist-card">
+          <div>
+            <h2 id="waitlist-title">Get on the&nbsp;waitlist.</h2>
+          </div>
+          <form class="waitlist-form" data-waitlist-form novalidate>
+            <p>Built specifically for Kentucky firms managing multi-county local filings. Early access slots open as we onboard design partners.</p>
+            <div class="waitlist-form__row">
+              <label class="sr-only" for="waitlist-email">Email address</label>
+              <input id="waitlist-email" name="email" type="email" autocomplete="email" placeholder="you@firm.cpa" required />
+              <button type="submit">Request access <span aria-hidden="true">→</span></button>
+            </div>
+            <p class="waitlist-form__message" data-waitlist-message>We only use this address to confirm your slot. No marketing emails.</p>
+          </form>
+        </div>
+        <footer class="footer">
+          <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true">C</span><span class="brand__name">Cattax</span></a>
+          <span>© 2026 Cattax, Inc.</span>
+          <span>Built in Kentucky</span>
+          <span>Privacy · Terms · Security</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
